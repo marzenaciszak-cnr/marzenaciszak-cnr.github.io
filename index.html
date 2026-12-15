@@ -1,1 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marzena Ciszak | Webpage</title>
+<style>
+  :root {
+    --ink: #1b2a41; --paper: #f6f7f9; --card: #ffffff;
+    --accent: #2b6a8a; --muted: #5a6677; --line: #d8dde4;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #e8edf3; --paper: #141b26; --card: #1c2533;
+      --accent: #7cc0e0; --muted: #a2adbb; --line: #2e3a4c;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font: 18px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font: 700 2.2rem/1.15 Georgia, "Times New Roman", serif; margin: 0 0 4px; }
+  .role { color: var(--muted); margin: 0 0 28px; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 12px 0; margin-bottom: 32px;
+        border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  a { color: var(--accent); }
+  .intro { display: flex; gap: 32px; align-items: flex-start; }
+  .intro img { width: 150px; height: auto; border-radius: 4px; flex: none; }
+  h2 { font: 700 1.3rem Georgia, "Times New Roman", serif; margin: 0 0 8px; }
+  ul { margin: 0 0 24px; padding-left: 1.2em; }
+  .mail { color: var(--muted); font-size: 0.95rem; }
+  @media (max-width: 560px) {
+    .intro { flex-direction: column-reverse; }
+    h1 { font-size: 1.8rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Marzena Ciszak, PhD</h1>
+  <p class="role">CNR – Istituto Nazionale di Ottica, Sesto Fiorentino</p>
 
+  <nav>
+    <a href="http://fox.ino.it/home/marzena/research.htm">Past projects</a>
+    <a href="http://fox.ino.it/home/marzena/publica.htm">Publications</a>
+    <a href="https://www.ino.it/?page_id=3396&amp;p=jcr&amp;nome=Ciszak%20M.">INO site</a>
+    <a href="http://fox.ino.it/home/marzena/links.htm">Links</a>
+  </nav>
+
+  <div class="intro">
+    <section>
+      <h2>Research interests</h2>
+      <ul>
+        <li>Biophysics</li>
+        <li>Excitable systems</li>
+        <li>Chaotic dynamics</li>
+        <li>Synchronization</li>
+        <li>Networks</li>
+        <li>Analogue gravity</li>
+      </ul>
+      <p class="mail">E-mail: marzena.ciszak [at] ino.cnr.it</p>
+    </section>
+    <img src="Ciszak1.jpg" alt="Portrait of Marzena Ciszak" onerror="this.remove()">
+  </div>
+</main>
+</body>
+</html>
